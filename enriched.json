@@ -1,14 +1,35 @@
 {
-  "generated_at": "2026-12-16T07:49:48.719084Z",
+  "generated_at": "2026-12-16T18:32:45.895882Z",
   "days_back": 30,
-  "count": 139,
+  "count": 140,
   "stats": {
-    "total_filings": 139,
+    "total_filings": 140,
     "distinct_categories": 9,
     "distinct_courts": 35,
     "needs_llm": 91
   },
   "actions": [
+    {
+      "docket_id": 75520382,
+      "case_name": "DAVIS v. CONVATEC INC.",
+      "docket_number": "2:26-cv-09469",
+      "court": "District Court, E.D. Pennsylvania",
+      "court_id": "paed",
+      "date_filed": "2026-12-15",
+      "nature_of_suit": "890 Other Statutes: Other Statutory Actions",
+      "nos_code": "890",
+      "cause": "28:1332 Diversity-(Citizenship)",
+      "parties_summary": "DOMONIC DAVIS; CONVATEC INC.; GLOBAL AFFILIATES, INC.",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75520382/davis-v-convatec-inc/",
+      "complaint_url": "https://storage.courtlistener.com/recap/gov.uscourts.paed.667161/gov.uscourts.paed.667161.1.0.pdf",
+      "snippet": "        Case 2:26-cv-09469-GAM               Document 1         Filed 12/15/26        Page 1 of 55\n\n\n\n\n                       IN THE UNITED STATES DISTRICT COURT\n                    FOR THE EASTERN DISTRICT OF PENNSYLVANIA\n\nDOMONIC DAVIS, on behalf of himself and                   Civil Action No.\nall others similarly situated,\n\n                                     Plaintiff,           COMPLAINT\u2014CLASS ACTION\n\n                       v.\n\nCONVATEC INC. and GLOBAL\nAFFILIATES, INC. d/b/a HUSK,       ",
+      "category": "Privacy/TCPA/Data",
+      "subcategory": "Other Statutory Actions",
+      "category_source": "rule",
+      "category_confidence": 0.6,
+      "ingest_source": "poll",
+      "law360_coverage": []
+    },
     {
       "docket_id": 75519821,
       "case_name": "Gatej v. Kalshi Klear LLC",
