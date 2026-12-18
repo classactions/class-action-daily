@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T01:52:39.572763Z",
+  "generated_at": "2026-12-18T07:34:07.278391Z",
   "days_back": 30,
-  "count": 126,
+  "count": 127,
   "stats": {
-    "total_filings": 126,
+    "total_filings": 127,
     "distinct_categories": 10,
     "distinct_courts": 33,
-    "needs_llm": 79
+    "needs_llm": 80
   },
   "actions": [
     {
@@ -73,6 +73,27 @@
       "law360_coverage": []
     },
     {
+      "docket_id": 75534117,
+      "case_name": "Wallace v. Deloitte & Touche LLP",
+      "docket_number": "1:26-cv-11126",
+      "court": "District Court, S.D. New York",
+      "court_id": "nysd",
+      "date_filed": "2026-12-17",
+      "nature_of_suit": "360 P.I.: Other",
+      "nos_code": "360",
+      "cause": "28:1332bc Diversity-Breach of Contract",
+      "parties_summary": "Deloitte & Touche LLP; Jason Andrew Wallace",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75534117/wallace-v-deloitte-touche-llp/",
+      "complaint_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.679746/gov.uscourts.nysd.679746.1.0.pdf",
+      "snippet": "               Case 1:26-cv-11126       Document 1       Filed 12/17/26     Page 1 of 28\n\n\n\n\n                         IN THE UNITED STATES DISTRICT COURT\n                       FOR THE SOUTHERN DISTRICT OF NEW YORK\n\n\n    JASON ANDREW WALLACE,                           Case No.:\n    individually and on behalf of all others\n    similarly situated,\n                  Plaintiff,\n                                                    CLASS ACTION COMPLAINT\n    v.\n    DELOITTE & TOUCHE LLP,               ",
+      "category": "Other",
+      "subcategory": "Other",
+      "category_source": "rule",
+      "category_confidence": 0.2,
+      "ingest_source": "poll",
+      "law360_coverage": []
+    },
+    {
       "docket_id": 75533672,
       "case_name": "Newsweek LLC v. OpenAI Foundation",
       "docket_number": "1:26-cv-11125",
@@ -82,7 +103,7 @@
       "nature_of_suit": "820 Copyright",
       "nos_code": "820",
       "cause": "17:501 Copyright Infringement",
-      "parties_summary": "Newsweek Publishing LLC; Newsweek LLC; OAI Corporation; OAI International, Inc.",
+      "parties_summary": "OpenAI Foundation; OAI Corporation; OpenAI Startup Fund GP I LLC; OpenAI Startup Fund Management LLC",
       "courtlistener_url": "https://www.courtlistener.com/docket/75533672/newsweek-llc-v-openai-foundation/",
       "complaint_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.679740/gov.uscourts.nysd.679740.1.0.pdf",
       "snippet": "        Case 1:26-cv-11125          Document 1   Filed 12/17/26   Page 1 of 49\n\n\n\n\n                       UNITED STATES DISTRICT COURT\n                      SOUTHERN DISTRICT OF NEW YORK\n\n\nNEWSWEEK LLC, NEWSWEEK PUBLISHING\nLLC, NEWSWEEK MAGAZINE LLC, AND                   No. 1:26-cv-11125\nNW MEDIA HOLDINGS CORP., on Behalf of\nThemselves and All Others Similarly Situated,     CLASS ACTION COMPLAINT\n\n                      Plaintiffs,                 JURY TRIAL DEMANDED\n\n                     v.\n\nO",
