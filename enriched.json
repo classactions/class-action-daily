@@ -1,14 +1,35 @@
 {
-  "generated_at": "2026-12-25T19:59:09.396836Z",
+  "generated_at": "2026-12-25T23:45:02.937311Z",
   "days_back": 30,
-  "count": 136,
+  "count": 137,
   "stats": {
-    "total_filings": 136,
+    "total_filings": 137,
     "distinct_categories": 9,
     "distinct_courts": 40,
-    "needs_llm": 90
+    "needs_llm": 91
   },
   "actions": [
+    {
+      "docket_id": 75572061,
+      "case_name": "Pallman v. Birdi, Inc.",
+      "docket_number": "2:26-cv-14886",
+      "court": "District Court, E.D. Michigan",
+      "court_id": "mied",
+      "date_filed": "2026-12-25",
+      "nature_of_suit": "360 P.I.: Other",
+      "nos_code": "360",
+      "cause": "28:1332 Diversity-Personal Injury",
+      "parties_summary": "Pallman; Birdi, Inc.",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75572061/pallman-v-birdi-inc/",
+      "complaint_url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.400900/gov.uscourts.mied.400900.1.0.pdf",
+      "snippet": "     Case 2:26-cv-14886-BRM-CI ECF No. 1, PageID.1 Filed 12/25/26 Page 1 of 31\n\n\n\n\n                             UNITED STATES DISTRICT COURT\n\n                            EASTERN DISTRICT OF MICHIGAN\n\n\nNINA PALLMAN, individually, and on              Case No.\nbehalf of all others similarly situated,\n                                                CLASS ACTION\n                       Plaintiff,\nv.                                              COMPLAINT FOR DAMAGES,\n                                   ",
+      "category": "Other",
+      "subcategory": "Other",
+      "category_source": "rule",
+      "category_confidence": 0.2,
+      "ingest_source": "poll",
+      "law360_coverage": []
+    },
     {
       "docket_id": 75571706,
       "case_name": "Crumpton v. Orlando Health Inc",
