@@ -1,14 +1,35 @@
 {
-  "generated_at": "2027-01-01T12:00:08.320507Z",
+  "generated_at": "2027-01-01T19:37:44.171413Z",
   "days_back": 30,
-  "count": 157,
+  "count": 158,
   "stats": {
-    "total_filings": 157,
+    "total_filings": 158,
     "distinct_categories": 9,
     "distinct_courts": 44,
-    "needs_llm": 111
+    "needs_llm": 112
   },
   "actions": [
+    {
+      "docket_id": 75597497,
+      "case_name": "dickson v. evergreen financial counseling",
+      "docket_number": "4:27-cv-00001",
+      "court": "District Court, N.D. Texas",
+      "court_id": "txnd",
+      "date_filed": "2027-01-01",
+      "nature_of_suit": "190 Contract: Other Contract",
+      "nos_code": "190",
+      "cause": "28:1332 Diversity-Contract Dispute",
+      "parties_summary": "dickson; evergreen financial counseling",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75597497/dickson-v-evergreen-financial-counseling/",
+      "complaint_url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.433260/gov.uscourts.txnd.433260.1.0.pdf",
+      "snippet": "     Case 4:27-cv-00001-P        Document 1        Filed 01/01/27       Page 1 of 17      PageID 1\n\n\n\n                             UNITED STATES DISTRICT COURT\n                              NORTHERN DISTRICT OF TEXAS\n\nCAROLE DICKSON, individually and                   Case No.      4:27-cv-0001\non behalf of all others similarly\nsituated,                                          CLASS ACTION\n\n                                                   CLASS ACTION COMPLAINT\n              Plaintiff,\n\nv.   ",
+      "category": "Other",
+      "subcategory": "Other",
+      "category_source": "rule",
+      "category_confidence": 0.2,
+      "ingest_source": "poll",
+      "law360_coverage": []
+    },
     {
       "docket_id": 75596091,
       "case_name": "Hernandez v. ezTaxReturn.com, LLC",
